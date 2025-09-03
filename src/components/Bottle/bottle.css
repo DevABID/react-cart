@@ -1,0 +1,13 @@
+.bottle{
+    border: 2px solid springgreen;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.bottle img{
+    width: 250px;
+}
+
+.btn{
+    background-color: burlywood;
+}
